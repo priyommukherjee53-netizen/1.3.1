@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Product Cards</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to bottom, #f4f6f8, #e9edf1);
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 60px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #ffffff;
+            width: 300px;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .image-placeholder {
+            background: #eef1f4;
+            height: 180px;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .inner-box {
+            width: 90px;
+            height: 90px;
+            background: #d5dbe1;
+            border-radius: 15px;
+        }
+
+        .card h2 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .in-stock {
+            background-color: #d4edda;
+            color: #155724;
+        }
+
+        .out-stock {
+            background-color: #f8d7da;
+            color: #721c24;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <div class="image-placeholder">
+                <div class="inner-box"></div>
+            </div>
+            <h2>Wireless Headphones</h2>
+            <p class="price">$129.99</p>
+            <span class="badge in-stock">In Stock</span>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <div class="image-placeholder">
+                <div class="inner-box"></div>
+            </div>
+            <h2>Mechanical Keyboard</h2>
+            <p class="price">$89.99</p>
+            <span class="badge out-stock">Out of Stock</span>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <div class="image-placeholder">
+                <div class="inner-box"></div>
+            </div>
+            <h2>Smart Watch</h2>
+            <p class="price">$199.99</p>
+            <span class="badge in-stock">In Stock</span>
+        </div>
+
+    </div>
+
+</body>
+</html>
